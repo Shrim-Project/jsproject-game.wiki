@@ -1,3 +1,3 @@
-Welcome to the jsproject-game wiki!
+Welcome to the JS project-game wiki!
 
-- Our goal is to develop a user-friendly, interactive game using JavaScript, HTML and CSS - it will be a web-based application 
+- Our goal is to develop a user-friendly, interactive game using JavaScript and HTML-it will be a web-based game! 
