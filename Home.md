@@ -4,3 +4,6 @@
 
 
 ## Project Shrim!
+
+Please enjoy our complimentary GIF!
+![](http://www.gpwa.org/forum/images/imported/2014/01/funnygifswhennoonesaroundlarge-1.gif)
