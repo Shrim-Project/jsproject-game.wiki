@@ -7,7 +7,7 @@ Roles:
 * Kris Jessa - Lead Developer
 * Neel Ismail - Product Owner, Developer
 
-User Story:
+Product Backlog:
 
 * When I play the game, I want two characters
 * When I click the right-arrow, I want the character on the screen to move right
