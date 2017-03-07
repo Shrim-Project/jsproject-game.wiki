@@ -14,6 +14,6 @@ User Story:
 * When I click the left-arrow, I want the character on the screen to move left
 * When I click the up-arrow, I want the character on the screen to move up
 * When I click the down-arrow, I want the character on the screen to move down
-* When a character goes over a coin, I want the user’s score to be incremented by one
+* When a character goes over a coin, I want the user’s score to be incremented by one up 
 * When two characters are close to each other, I want the characters to be able to attack each other
 * When a character is attacked, I want the character to spawn in a new corner on the screen
