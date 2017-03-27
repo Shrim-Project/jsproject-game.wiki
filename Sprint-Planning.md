@@ -3,8 +3,8 @@ In today's sprint planning session, we assigned each other's roles and responsib
 Roles:
 
 * Eric McDowell - Q/A, Artist, and Developer
-* Shrimad Vora - Scrum Master and Developer
-* Kris Jessa - Lead Developer
+* Shrimad Vora - Scrum Master
+* Kais Jessa - Lead Developer
 * Neel Ismail - Product Owner, Developer
 
 Sprint Backlog:
