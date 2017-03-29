@@ -1,6 +1,6 @@
 Mar 9 2017 
 
-# game.html 
+# Game.html 
 - Used the base code, with a single ball that moves smoothly with arrow keys (purple ball) 
 
 - Added bouncing to ball by reversing the velocity when making contact with the canvas borders.
@@ -20,4 +20,25 @@ Mar 9 2017
 - Added collision, the score goes up by 1 after each collision by a player, but the coins do not disappear
 
 - Fixed the bug, the coins now disappear and 2 scores were made, one for each player. In addition the scores do not flicker anymore 
+
+- Added a win page, after score = 100 for any player, the win page will draw the name of the character that won while congratulating the winner. 
+
+# Load.html 
+- A loading page was added, animation of bar loading from 1 - 100% (looks classy)
+
+- Bug Fixing, the load bar smoothly transitions to the game 
+
+- Added a cool background to the loading animation 
+
+- added a button to connect the load page to the game.html
+
+# Index.html
+- This is the title page 
+
+- Added a button that connects the title page to the actual game.html
+
+- Used CSS to stylize the button and the title, added a cool background
+
+- Changed the button path to go to the loading page, then the game page 
+
 
