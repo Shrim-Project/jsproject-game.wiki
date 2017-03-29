@@ -41,4 +41,6 @@ Mar 9 2017
 
 - 03/26/17 - Changed the button path to go to the loading page, then the game page 
 
+- 03/29/17 - The golden blocks were changed to actual coin images the silver coins are worth 1 point and there are 9 per round, the gold coin is worth 3 points and spawns once per round. 
+
 
