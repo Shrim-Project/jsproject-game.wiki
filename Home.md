@@ -6,4 +6,4 @@
 ## Project Shrim!
 
 Please enjoy our complimentary pic!
-![](https://s9.postimg.org/u7l3u4bm7/DISCUST.jpg)
+![https://s12.postimg.org/law6cju19/26259337.png](https://s12.postimg.org/law6cju19/26259337.png)
